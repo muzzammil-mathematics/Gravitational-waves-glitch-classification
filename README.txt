@@ -1,3 +1,6 @@
+# Gravitational-waves-glitch-classification
+I used k-NN and k-means for classifying and grouping different type of glitches of LIGO using open-source metadata.
+If the provided code does not work run in google collab the following,
 
 from pathlib import Path
 import py_compile, textwrap, os
@@ -665,6 +668,12 @@ path.write_text(script, encoding="utf-8")
 py_compile.compile(str(path), doraise=True)
 
 print("File created and syntax-checked successfully:", path)
+
+Then run,
+
 from google.colab import files
 uploaded = files.upload()
+
+Then select the python file of the repository and run,
+
 %run /content/gravity_spy_unified_knn_kmeans.py
